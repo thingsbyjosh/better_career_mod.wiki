@@ -18,9 +18,14 @@ Welcome to the BCM documentation. This wiki covers all systems, features, and co
 
 ### Economy
 - [Vehicle Marketplace](Vehicle-Marketplace) — Buying and selling vehicles
-- [Negotiation](Negotiation) — Haggling with sellers, defect detection
+- [Negotiation](Negotiation) — Haggling with sellers and buyers
 - [Pricing Engine](Pricing-Engine) — How vehicle values are calculated
-- [Dealerships](Dealerships) — Official brand dealerships
+- [Dealerships](Dealerships) — 10 official brand dealerships
+
+### Vehicles & Parts
+- [Parts Shop](Parts-Shop) — O'Really Auto Parts store
+- [Paint Shop](Paint-Shop) — Vehicle painting by garage tier
+- [Garages](Garages) — Storage, tiers, dyno, vehicle transfer
 
 ### Delivery & Logistics
 - [PlanEx Courier](PlanEx-Courier) — Multi-stop delivery dispatch system
@@ -34,9 +39,7 @@ Welcome to the BCM documentation. This wiki covers all systems, features, and co
 - [Radar & Speed Traps](Radar-and-Speed-Traps) — Mobile radar, speed cameras
 
 ### Properties
-- [Garages](Garages) — Buying, upgrading, and managing garages
 - [Real Estate](Real-Estate) — Property taxes, tiers, capacity
-- [Paint Shop](Paint-Shop) — Vehicle painting by garage tier
 
 ### Social
 - [Phone](Phone) — Mobile phone interface and apps

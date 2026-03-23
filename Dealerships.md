@@ -2,25 +2,28 @@
 
 ## Official Brand Dealerships
 
-BCM features 7 licensed dealerships, each selling their brand's vehicles at full retail price:
+BCM features 10 brand dealerships, each selling their brand's vehicles at full retail price:
 
 | Dealership | Brand |
 |------------|-------|
 | Autobello Motors | Autobello |
 | Bruckell Automotive | Bruckell |
-| AMCO Motors | AMCO |
+| Cherrier Auto | Cherrier |
+| Civetta Motors | Civetta |
+| ETK Performance | ETK |
 | Gavril Dynamics | Gavril |
 | Hirochi Motors | Hirochi |
 | Ibishu Auto | Ibishu |
-| Burnside Motors | Burnside |
+| Soliad Luxury | Soliad |
+| Wentward Commercial | Wentward |
 
 ## Dealership vs Marketplace
 
 | | Dealership | Marketplace |
 |---|-----------|-------------|
-| Price | Full retail | Variable (negotiable) |
+| Price | Full retail (200% markup) | Variable (negotiable) |
 | Condition | New/Excellent | Any |
-| Defects | None | Possible |
+| Defects | None | Possible (hidden) |
 | Negotiation | No | Yes |
 | Selection | Brand-specific | All brands |
 | Financing | Direct | Via bank loans |
@@ -28,7 +31,11 @@ BCM features 7 licensed dealerships, each selling their brand's vehicles at full
 ## Accessing Dealerships
 
 Each dealership has its own website accessible through the in-game browser, featuring:
-- Vehicle catalog
-- Detail pages with specs
-- Purchase interface
-- FAQ and About pages
+- Vehicle catalog with filtering
+- Detail pages with specs and images
+- Purchase and checkout interface
+- About and FAQ pages
+
+Dealership sites are **hidden** from the browser start page. You can discover them through:
+- Rotating banner ads on other sites
+- Typing the URL directly (e.g., `gavril.com`)
